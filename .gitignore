@@ -1,0 +1,16 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data: raw files and the database are rebuilt by the load script
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
